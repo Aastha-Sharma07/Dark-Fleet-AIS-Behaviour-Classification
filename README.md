@@ -61,6 +61,8 @@ Wider or interpolated partner search for the pair classes, removing vessel-type 
 | `final_pipeline.ipynb` | rebuilds `submission_final.csv` and re-checks the validation numbers |
 | `submission_final.csv` | the final upload |
 
+Note: the `test_probs_*.npy` model outputs (about 2 MB each) are not included in this repository. `final_pipeline.ipynb` keeps its saved outputs, which show that the final blend reproduces `submission_final.csv` exactly (0 of 15000 labels differ).
+
 ## Run order
 
 See the table in `final_pipeline.ipynb`. In short: `run_feats.py` for train, unlabelled, test and 3 degraded train copies; `pipeline.py cv`;
